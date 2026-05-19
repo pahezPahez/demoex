@@ -1,0 +1,9 @@
+<svg width="760" height="360" viewBox="0 0 760 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="360" fill="#2A1810"/>
+  <circle cx="612" cy="62" r="116" fill="#C88A45" opacity=".45"/>
+  <path d="M70 274C162 168 260 169 352 274" stroke="#FFF2D8" stroke-width="8" opacity=".45"/>
+  <path d="M257 274C349 168 447 169 539 274" stroke="#FFF2D8" stroke-width="8" opacity=".25"/>
+  <rect x="70" y="250" width="610" height="34" rx="17" fill="#FFF2D8" opacity=".22"/>
+  <text x="52" y="78" fill="#FFF8E8" font-family="Arial" font-size="34" font-weight="700">Фото зала</text>
+  <text x="52" y="118" fill="#FFF8E8" opacity=".72" font-family="Arial" font-size="20">замените этот SVG на своё изображение</text>
+</svg>

@@ -1,0 +1,140 @@
+@font-face {
+  font-family: "TitleFont";
+  src: local("Georgia");
+}
+
+@font-face {
+  font-family: "TextFont";
+  src: local("Segoe UI");
+}
+
+@font-face {
+  font-family: "AccentFont";
+  src: local("Trebuchet MS");
+}
+
+.action-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px;
+  margin-bottom: 16px;
+}
+
+.action-card p,
+.request-card p,
+.admin-card p {
+  margin: 0 0 4px;
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.action-card b {
+  font-family: "TitleFont", Georgia, serif;
+  font-size: 17px;
+}
+
+.action-card a {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  font-size: 24px;
+}
+
+.block-title {
+  margin: 0 0 10px;
+  font-family: "TitleFont", Georgia, serif;
+  font-size: 22px;
+}
+
+.empty {
+  padding: 17px;
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+  color: var(--muted);
+}
+
+.request-card,
+.admin-card {
+  display: grid;
+  gap: 10px;
+  padding: 15px;
+  margin-bottom: 12px;
+}
+
+.request-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.request-head h3 {
+  margin: 0;
+  font-family: "TitleFont", Georgia, serif;
+  font-size: 17px;
+}
+
+.request-card span,
+.admin-info span {
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.review {
+  padding: 12px;
+  border-radius: 17px;
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+  color: var(--muted);
+  background: rgba(156, 87, 39, .1);
+  font-size: 13px;
+}
+
+.review,
+.review-form {
+  margin-top: 4px;
+}
+
+.review-form,
+.room-list {
+  display: grid;
+  gap: 8px;
+}
+
+.room-list {
+  gap: 10px;
+}
+
+.room {
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: #fffdf7;
+}
+
+.room.active {
+  border-color: rgba(156, 87, 39, .72);
+  box-shadow: 0 0 0 4px rgba(156, 87, 39, .11);
+}
+
+.room input {
+  display: none;
+}
+
+.room small {
+  font-family: "AccentFont", "Trebuchet MS", Arial, sans-serif;
+  color: var(--main);
+}
+
+.room p {
+  margin: 0;
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.35;
+}

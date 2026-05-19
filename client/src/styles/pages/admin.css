@@ -1,0 +1,28 @@
+@font-face {
+  font-family: "TitleFont";
+  src: local("Georgia");
+}
+
+@font-face {
+  font-family: "TextFont";
+  src: local("Segoe UI");
+}
+
+@font-face {
+  font-family: "AccentFont";
+  src: local("Trebuchet MS");
+}
+
+.filter {
+  display: grid;
+  gap: 8px;
+  padding: 14px;
+  margin-bottom: 14px;
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+}
+
+.admin-info {
+  display: grid;
+  gap: 5px;
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+}

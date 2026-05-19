@@ -1,0 +1,8 @@
+<svg width="760" height="360" viewBox="0 0 760 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="360" fill="#3A1F14"/>
+  <circle cx="190" cy="165" r="92" fill="#E8BC73" opacity=".34"/>
+  <circle cx="354" cy="165" r="92" fill="#FFF2D8" opacity=".14"/>
+  <circle cx="518" cy="165" r="92" fill="#E8BC73" opacity=".24"/>
+  <path d="M104 268H656" stroke="#FFF8E8" stroke-width="8" opacity=".35"/>
+  <text x="56" y="78" fill="#FFF8E8" font-family="Arial" font-size="34" font-weight="700">Фото деталей</text>
+</svg>

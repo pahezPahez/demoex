@@ -1,0 +1,8 @@
+<svg width="760" height="360" viewBox="0 0 760 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="360" fill="#573019"/>
+  <rect x="64" y="70" width="632" height="210" rx="42" fill="#FFF2D8" opacity=".16"/>
+  <circle cx="184" cy="176" r="65" fill="#F6C979" opacity=".62"/>
+  <circle cx="384" cy="176" r="65" fill="#F6C979" opacity=".32"/>
+  <circle cx="584" cy="176" r="65" fill="#F6C979" opacity=".48"/>
+  <text x="56" y="78" fill="#FFF8E8" font-family="Arial" font-size="34" font-weight="700">Фото ресторана</text>
+</svg>

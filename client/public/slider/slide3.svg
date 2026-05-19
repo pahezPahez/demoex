@@ -1,0 +1,7 @@
+<svg width="760" height="360" viewBox="0 0 760 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="360" fill="#4F6E43"/>
+  <path d="M0 284C150 210 280 336 430 248C550 178 640 206 760 146V360H0V284Z" fill="#FFF2D8" opacity=".2"/>
+  <circle cx="600" cy="92" r="82" fill="#F8D68A" opacity=".55"/>
+  <path d="M86 254C166 134 250 135 330 254" stroke="#FFF8E8" stroke-width="10" opacity=".42"/>
+  <text x="56" y="78" fill="#FFF8E8" font-family="Arial" font-size="34" font-weight="700">Фото веранды</text>
+</svg>

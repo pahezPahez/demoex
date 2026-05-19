@@ -1,0 +1,41 @@
+@font-face {
+  font-family: "TitleFont";
+  src: local("Georgia");
+}
+
+@font-face {
+  font-family: "TextFont";
+  src: local("Segoe UI");
+}
+
+@font-face {
+  font-family: "AccentFont";
+  src: local("Trebuchet MS");
+}
+
+.status {
+  height: fit-content;
+  padding: 7px 10px;
+  border-radius: 99px;
+  background: rgba(42, 24, 16, .86);
+  font-family: "AccentFont", "Trebuchet MS", Arial, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.status.new {
+  color: #35b86b;
+}
+
+.status.assigned {
+  color: #fff;
+}
+
+.status.finished {
+  color: #61d9ff;
+}
+
+.status.default {
+  color: #fff8e8;
+}

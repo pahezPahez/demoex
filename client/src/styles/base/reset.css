@@ -1,0 +1,53 @@
+@font-face {
+  font-family: "TitleFont";
+  src: local("Georgia");
+}
+
+@font-face {
+  font-family: "TextFont";
+  src: local("Segoe UI");
+}
+
+@font-face {
+  font-family: "AccentFont";
+  src: local("Trebuchet MS");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: #241912;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "TitleFont", Georgia, serif;
+}
+
+p,
+span,
+a,
+small {
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}

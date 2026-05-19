@@ -1,0 +1,86 @@
+@font-face {
+  font-family: "TitleFont";
+  src: local("Georgia");
+}
+
+@font-face {
+  font-family: "TextFont";
+  src: local("Segoe UI");
+}
+
+@font-face {
+  font-family: "AccentFont";
+  src: local("Trebuchet MS");
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.topbar p {
+  margin: 0 0 8px;
+  font-family: "AccentFont", "Trebuchet MS", Arial, sans-serif;
+  color: var(--main);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-family: "TitleFont", Georgia, serif;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.topbar span {
+  display: block;
+  margin-top: 7px;
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.topbar-buttons {
+  display: flex;
+  gap: 7px;
+}
+
+.topbar-buttons button {
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border-radius: 15px;
+}
+
+.bottom-menu {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  width: min(350px, calc(100vw - 32px));
+  padding: 8px;
+  border-radius: 24px;
+  background: rgba(42, 24, 16, .88);
+  backdrop-filter: blur(8px);
+  transform: translateX(-50%);
+}
+
+.bottom-menu a {
+  padding: 12px;
+  border-radius: 17px;
+  font-family: "AccentFont", "Trebuchet MS", Arial, sans-serif;
+  color: #fff8e8;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 800;
+}
+
+.bottom-menu a:hover {
+  background: rgba(255, 255, 255, .12);
+}

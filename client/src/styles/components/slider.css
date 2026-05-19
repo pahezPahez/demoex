@@ -1,0 +1,44 @@
+@font-face {
+  font-family: "TitleFont";
+  src: local("Georgia");
+}
+
+@font-face {
+  font-family: "TextFont";
+  src: local("Segoe UI");
+}
+
+@font-face {
+  font-family: "AccentFont";
+  src: local("Trebuchet MS");
+}
+
+.slider-box {
+  height: 176px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  border-radius: 30px;
+  background: var(--main-dark);
+}
+
+.slider-box img {
+  display: block;
+  width: 100%;
+  height: 176px;
+  object-fit: cover;
+  opacity: .82;
+}
+
+.slider-box b {
+  position: absolute;
+  left: 18px;
+  bottom: 24px;
+  font-family: "TitleFont", Georgia, serif;
+  color: #fff8e8;
+  font-size: 22px;
+  text-shadow: 0 3px 14px rgba(0, 0, 0, .35);
+}
+
+.swiper-pagination-bullet {
+  background: #fff8e8 !important;
+}

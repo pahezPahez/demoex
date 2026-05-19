@@ -1,0 +1,98 @@
+@font-face {
+  font-family: "TitleFont";
+  src: local("Georgia");
+}
+
+@font-face {
+  font-family: "TextFont";
+  src: local("Segoe UI");
+}
+
+@font-face {
+  font-family: "AccentFont";
+  src: local("Trebuchet MS");
+}
+
+.request-card,
+.admin-card,
+.action-card,
+.empty,
+.filter {
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  background: rgba(255, 250, 240, .86);
+  box-shadow: 0 10px 28px rgba(58, 31, 20, .08);
+}
+
+.simple-form,
+.card-form {
+  display: grid;
+  gap: 12px;
+}
+
+.card-form {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 26px;
+  background: rgba(255, 250, 240, .86);
+}
+
+.card-form h2 {
+  margin: 0 0 4px;
+  font-family: "TitleFont", Georgia, serif;
+  font-size: 24px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid var(--line);
+  border-radius: 17px;
+  outline: none;
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+  color: var(--text);
+  background: #fffdf7;
+}
+
+textarea {
+  min-height: 72px;
+  resize: none;
+}
+
+label {
+  display: grid;
+  gap: 7px;
+  font-family: "TextFont", "Segoe UI", Arial, sans-serif;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+button,
+.action-card a {
+  padding: 13px 16px;
+  border: 0;
+  border-radius: 18px;
+  font-family: "AccentFont", "Trebuchet MS", Arial, sans-serif;
+  color: #fff8e8;
+  background: var(--main-dark);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+button:hover,
+.action-card a:hover {
+  opacity: .92;
+}
+
+.delete-button {
+  border: 1px solid rgba(134, 49, 35, .25);
+  color: #863123;
+  background: rgba(134, 49, 35, .08);
+}
+
+.delete-button:hover {
+  background: rgba(134, 49, 35, .13);
+}
